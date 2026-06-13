@@ -1,0 +1,15 @@
+flask
+flask-cors
+gunicorn
+pandas
+scikit-learn
+python-dotenv
+pdfminer.six
+docx2txt
+requests
+faiss-cpu
+huggingface_hub
+rapidfuzz
+PyMuPDF
+numpy
+transformers
